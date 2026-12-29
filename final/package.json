@@ -1,0 +1,31 @@
+{
+  "name": "newyear-pack-installer",
+  "version": "1.0.0",
+  "description": "Установщик новогодней сборки Minecraft",
+  "main": "main.js",
+  "author": "NewYearPack",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/mock-test.js",
+    "dist": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "local.newyearpack.installer",
+    "productName": "NewYearPack",
+    "compression": "maximum",
+    "files": ["main.js", "preload.js", "manifest.json", "src/**/*", "renderer/**/*", "assets/**/*"],
+    "asarUnpack": ["assets/**/*"],
+    "directories": { "output": "dist" },
+    "win": {
+      "target": [{ "target": "portable", "arch": ["x64"] }],
+      "signAndEditExecutable": false
+    },
+    "portable": { "artifactName": "NewYearPack-Installer.exe" }
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+<title>Новогодняя сборка</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="scene"></canvas>
+<header class="titlebar"><div class="tb-btns"><button id="btnMin">&#8211;</button><button id="btnClose">&#10005;</button></div></header>
+<main>
+  <section class="hero">
+    <div class="glow" id="glow"></div>
+    <canvas id="logo" class="logo" width="360" height="360"></canvas>
+    <div id="logoFallback" hidden></div>
+    <div class="caption">Создано с помощью Claude</div>
+  </section>
+  <div class="card">
+  <section class="view" id="viewSetup">
+    <h1 id="packName">Новогодняя сборка</h1>
+    <div class="sub">Всё установится само</div>
+    <button id="btnInstall" class="primary">Установить</button>
+    <div class="chip" id="freesmChip" hidden>+ будет установлен Freesm Launcher</div>
+    <div class="warn" id="warnMain"></div>
+    <div class="where" id="where"></div>
+    <button id="btnSettings" class="link">Настройки</button>
+  </section>
+  <section class="view" id="viewProgress" hidden>
+    <div class="stage-line"><span id="stageTitle">Запуск</span></div>
+    <div class="bar"><div class="fill" id="barFill"></div></div>
+    <div class="meta"><span id="barPct">0%</span><span>моды <b id="cMods">0 / 0</b> · библиотеки <b id="cLibs">0 / 0</b></span></div>
+    <div class="sub" id="hint"></div>
+    <div id="result" hidden><h1 id="resTitle"></h1><div id="resText"></div><div id="resBtns"></div></div>
+    <button id="btnDetails" class="link">Подробности</button>
+    <div id="details" hidden><div class="meta"><span id="cBytes"></span><span id="cSpeed"></span></div><div class="term" id="term"></div></div>
+  </section>
+  </div>
+</main>
+<div class="sheet" id="sheet" hidden>
+  <div class="head"><b>Настройки</b><button id="sheetClose" class="link">Готово</button></div>
+  <label class="lbl">Куда устанавливать</label>
+  <div class="row"><select id="targetSel"></select><button id="btnBrowse">Обзор</button></div>
+  <div class="small" id="targetPath"></div><div class="small" id="targetNote"></div>
+  <label class="chk" id="rowFreesm"><input type="checkbox" id="optFreesm" checked><span>Установить Freesm Launcher</span></label>
+  <label class="chk" id="rowFabric"><input type="checkbox" id="optFabric" checked><span>Установить Fabric</span></label>
+  <label class="chk"><input type="checkbox" id="optShader" checked><span>Шейдеры <em id="shaderName"></em></span></label>
+  <button id="btnMods" class="link">Список модов</button>
+  <div id="mods" hidden>
+    <div class="row"><button id="modsAll">Все</button><button id="modsNone">Снять все</button><button id="modsClose">Свернуть</button></div>
+    <div class="small" id="modsWarn"></div><div id="modsList"></div>
+  </div>
+</div>
+<div class="sheet" id="admin" hidden>
+  <div class="head"><b>Набор модов</b><button id="adminClose" class="link">Готово</button></div>
+  <div class="row"><button id="adminAdd">+ Добавить jar / zip</button><button id="adminReset">Вернуть встроенные</button></div>
+  <div class="small" id="adminDir"></div><div class="warn" id="adminWarn"></div><div id="adminList"></div>
+</div>
+<div hidden><span id="mcVer"></span><span id="loaderName"></span><span id="modCount"></span><span id="hudState"></span><span id="hudMc"></span><span id="hudLoader"></span><span id="fabricHint"></span><span id="freesmHint"></span><span id="stageNum"></span></div>
+<script src="logo-data.js"></script><script src="logo3d.js"></script><script src="app.js"></script><script src="scene.js"></script>
+</body></html>

@@ -1,0 +1,75 @@
+{
+  "name": "Новогодняя сборка",
+  "minecraft": "26.4.1",
+  "loader": "fabric",
+  "mods": [
+    {
+      "name": "ImmediatelyFast",
+      "file": "ImmediatelyFast-Fabric-1_18_1_26_4_1.jar"
+    },
+    {
+      "name": "EntityCulling",
+      "file": "entityculling-fabric-1_12_3-mc26_4.jar",
+      "needs": [
+        "Fabric API"
+      ]
+    },
+    {
+      "name": "Fabric API",
+      "file": "fabric-api-0_170_1_26_4_1.jar",
+      "lib": true
+    },
+    {
+      "name": "FerriteCore",
+      "file": "ferritecore-9_0_0-fabric.jar"
+    },
+    {
+      "name": "Iris",
+      "file": "iris-fabric-1_12_5_mc26_4_1.jar",
+      "needs": [
+        "Sodium"
+      ]
+    },
+    {
+      "name": "Journeymap",
+      "file": "journeymap-fabric-26_4_1-6_0_12.jar",
+      "needs": [
+        "Fabric API"
+      ]
+    },
+    {
+      "name": "Litematica",
+      "file": "litematica-fabric-26_4_1-0_30_2.jar",
+      "needs": [
+        "MaLiLib"
+      ]
+    },
+    {
+      "name": "Lithium",
+      "file": "lithium-fabric-0_27_1_mc26_4.jar"
+    },
+    {
+      "name": "MaLiLib",
+      "file": "malilib-fabric-26_4_1-0_31_1.jar",
+      "lib": true
+    },
+    {
+      "name": "Sodium",
+      "file": "sodium-fabric-0_9_4_mc26_4.jar"
+    }
+  ],
+  "shaders": [
+    {
+      "name": "ComplementaryReimagined_r5.10.1",
+      "file": "ComplementaryReimagined_r5.10.1.zip"
+    },
+    {
+      "name": "ComplementaryUnbound_r5.10.1",
+      "file": "ComplementaryUnbound_r5.10.1.zip"
+    },
+    {
+      "name": "photon_v1_4",
+      "file": "photon_v1_4.zip"
+    }
+  ]
+}
